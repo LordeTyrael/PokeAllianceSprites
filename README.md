@@ -6,12 +6,12 @@ Most files are sheets, not single frames. Dimensions are multiples of the 32×32
 
 | Folder | Files | Size | Common size |
 | --- | --- | --- | --- |
-| `itens` | 51,176 | 181 MB | 32×32, 64x64 |
+| `itens` | 51,180 | 181 MB | 32×32, 64x64 |
 | `effects` | 3,858 | 314 MB | 64×320, 32×320 |
 | `outfits` | 4,176 | 84 MB | 256×192, 256×256 |
 | `missiles` | 508 | 1.7 MB | 96×96, 192×192 |
 
-2,423 items, 190 outfits, 32 effects and 4 missiles were empty and were not included.
+2,423 items, 190 outfits, 36 effects and 4 missiles were empty and were not included.
 
 Names carry the sprite id from the `.dat`, zero-padded, so they sort the way you'd expect: `item_00100.png`, `outfit_0001.png`, `missile_001.png`.
 
